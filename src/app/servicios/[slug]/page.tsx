@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { CompanyLinkedIn } from "@/components/Social";
 import { notFound } from "next/navigation";
 import { getServiceBySlug, getServiceSlugs } from "@/data/services";
 import { site } from "@/data/site";
@@ -53,7 +54,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       <section className={styles.content}><Link className={styles.backLink} href="/servicios">← Todos los servicios</Link><div className={styles.contentGrid}><div><p className={styles.sectionLabel}>El enfoque</p><h2>Decisiones mejor informadas para avanzar con dirección.</h2></div><div><p className={styles.bodyCopy}>{service.approach}</p><div className={styles.deliverables}><p className={styles.sectionLabel}>Qué hacemos</p><ul>{service.deliverables.map((deliverable) => <li key={deliverable}>{deliverable}</li>)}</ul></div></div></div></section>
       <section className={styles.outcomes}><div className={styles.outcomesLabel}><p className={styles.sectionLabel}>El resultado</p><span>{service.number}</span></div><div className={styles.outcomesGrid}>{service.outcomes.map((outcome) => <article key={outcome.title}><h2>{outcome.title}</h2><p>{outcome.text}</p></article>)}</div></section>
       <section className={styles.finalCta}><p className={styles.kicker}>NODUS CONSULTING <span>/</span> PRÓXIMO PASO</p><h2>Conversemos sobre cómo llevar este desafío a la práctica.</h2><Link href="/#contacto" className={styles.ctaLink}>Contactanos <span aria-hidden="true">↗</span></Link></section>
-      <footer className={styles.footer}><Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} /><span>Consultoría portuaria estratégica</span><span>© 2025 NODUS</span></footer>
+      <footer className={styles.footer}><Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} /><span>Consultoría portuaria estratégica</span><CompanyLinkedIn /><span>© {new Date().getFullYear()} NODUS</span></footer>
     </main>
   );
 }

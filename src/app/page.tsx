@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { CompanyLinkedIn } from "@/components/Social";
 import { formatBlogDate, getReadingMinutes, getSortedPosts, getTitleParts } from "@/data/blogPosts";
 import { services } from "@/data/services";
 import styles from "./page.module.css";
@@ -75,7 +76,7 @@ export default function Home() {
       <section id="metodo" className={styles.method}><div className={styles.sectionLabel}><span>04</span><span>Método</span></div><div className={styles.methodContent}><h2>Claridad para decidir.<br /><em>Criterio para implementar.</em></h2><div className={styles.methodSteps}><div><span>01</span><strong>Entender</strong><p>Analizamos contexto, actores, restricciones y oportunidades.</p></div><div><span>02</span><strong>Diseñar</strong><p>Convertimos evidencia en escenarios y recomendaciones concretas.</p></div><div><span>03</span><strong>Activar</strong><p>Acompañamos la ejecución para que la estrategia produzca resultados.</p></div></div></div></section>
 
       <section id="contacto" className={styles.contact}><div className={styles.contactHeader}><p className={styles.kicker}>NODUS CONSULTING <span>/</span> CONTACTO</p><h2>El próximo paso empieza con una buena conversación.</h2><p className={styles.contactIntro}>Contanos qué desafío tiene hoy tu organización. Podemos ayudarte a ordenar el problema, evaluar alternativas y construir un camino viable para avanzar.</p><div className={styles.contactDetails}><a href={`mailto:${contact.email}`}>{contact.email} <span aria-hidden="true">↗</span></a><span>Argentina / Latinoamérica</span><span>Consultoría portuaria estratégica</span></div></div><ContactForm /></section>
-      <footer className={styles.footer}><Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} /><span>Consultoría portuaria estratégica</span><span>© 2025 NODUS</span></footer>
+      <footer className={styles.footer}><Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} /><span>Consultoría portuaria estratégica</span><CompanyLinkedIn /><span>© {new Date().getFullYear()} NODUS</span></footer>
     </main>
   );
 }

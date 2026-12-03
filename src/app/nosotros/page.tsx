@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
+import { CompanyLinkedIn } from "@/components/Social";
 import styles from "./page.module.css";
 import founderStyles from "./founders.module.css";
 
@@ -55,7 +56,7 @@ export default function NosotrosPage() {
       <section className={styles.advantages}><div className={styles.sectionLabel}><span>06</span><span>Qué nos distingue</span></div><div className={styles.advantagesContent}><h2>Una forma de trabajar pensada para el sistema portuario.</h2><ol>{advantages.map((advantage, index) => <li key={advantage}><span>{String(index + 1).padStart(2, "0")}</span>{advantage}</li>)}</ol></div></section>
 
       <section className={styles.finalCta}><p className={styles.kicker}>NODUS CONSULTING <span>/</span> CONTACTO</p><h2>Conversemos sobre el próximo desafío de tu organización.</h2><Link href="/#contacto" className={styles.ctaLink}>Contactanos <span aria-hidden="true">↗</span></Link></section>
-      <footer className={styles.footer}><Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} /><span>Consultoría portuaria estratégica</span><span>© 2025 NODUS</span></footer>
+      <footer className={styles.footer}><Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} /><span>Consultoría portuaria estratégica</span><CompanyLinkedIn /><span>© {new Date().getFullYear()} NODUS</span></footer>
     </main>
   );
 }

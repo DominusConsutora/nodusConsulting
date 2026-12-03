@@ -7,6 +7,8 @@ export type BlogPost = {
   date: string;
   heroImage: string;
   tags: string[];
+  /** Slugs de servicios relacionados (src/data/services.ts), para enlaces internos. */
+  services?: string[];
   body: string[];
   sections?: { heading: string; paragraphs: string[] }[];
 };
@@ -22,6 +24,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-10-01",
     heroImage: "/images/blog/master-plan-portuario-decision.webp",
     tags: ["Planificación", "Infraestructura", "Estrategia"],
+    services: ["master-plans-portuarios", "concesiones-ppp-y-licitaciones"],
     body: [],
     sections: [
       {
@@ -91,6 +94,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-10-08",
     heroImage: "/images/blog/puerto-invisible-mala-operacion.webp",
     tags: ["Operación", "Competitividad", "Logística"],
+    services: ["optimizacion-operativa-de-terminales", "gobernanza-y-tarifas"],
     body: [],
     sections: [
       {
@@ -152,6 +156,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-10-22",
     heroImage: "/images/blog/concesiones-portuarias-riesgos.webp",
     tags: ["Concesiones", "Regulación", "Gestión portuaria"],
+    services: ["concesiones-ppp-y-licitaciones", "regulacion-y-politicas-publicas"],
     body: [],
     sections: [
       {
@@ -217,6 +222,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-11-05",
     heroImage: "/images/blog/puerto-digital-puerto-inteligente.webp",
     tags: ["Transformación digital", "PCS", "Gobernanza"],
+    services: ["transformacion-digital-y-pcs", "gobernanza-y-tarifas"],
     body: [],
     sections: [
       {
@@ -294,6 +300,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-11-19",
     heroImage: "/images/blog/capacitacion-retencion-talento.webp",
     tags: ["Capacitación", "Recursos humanos", "Gobernanza"],
+    services: ["capacitacion-y-talento-portuario"],
     body: [],
     sections: [
       {
@@ -368,6 +375,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-11-24",
     heroImage: "/images/blog/financiamiento-climatico.webp",
     tags: ["Sostenibilidad", "Financiamiento", "Cambio climático"],
+    services: ["sostenibilidad-y-green-ports", "master-plans-portuarios"],
     body: [],
     sections: [
       {
@@ -468,6 +476,116 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "como-leer-pliego-portuario",
+    category: "Regulación",
+    title: "Antes de ofertar: cómo leer un pliego portuario",
+    excerpt:
+      "En una licitación portuaria la oferta se gana con números, pero el negocio se define en el pliego. Qué revisar antes de comprometerse por veinte o treinta años.",
+    author: "Cristian Rigueiro · Cofundador de NODUS",
+    date: "2026-12-03",
+    heroImage: "/images/blog/como-leer-pliego-portuario.webp",
+    tags: ["Regulación", "Concesiones", "Licitaciones"],
+    services: ["concesiones-ppp-y-licitaciones", "regulacion-y-politicas-publicas"],
+    body: [],
+    sections: [
+      {
+        heading: "Un error de enfoque",
+        paragraphs: [
+          "Cuando una empresa decide presentarse a una licitación portuaria, el pliego suele leerse como una lista de requisitos: qué hay que acreditar para quedar admitido y qué hay que presentar para competir. Los esfuerzos, que suelen consumir mucho tiempo, concentración y conocimientos, se concentran en la oferta técnica y en el precio.",
+          "Es comprensible, pero es un error de enfoque. El pliego no es solo la puerta de entrada al proceso. Es el contrato que la empresa va a firmar si gana, y que va a regir su negocio durante veinte o treinta años.",
+          "Lo que no se lee con atención antes de ofertar se paga después, y muchas veces pone en riesgo la calidad del servicio o de la obra que se licita. A veces en multas, a veces en inversiones no previstas, a veces en un conflicto que dura más que la propia obra. Leer bien un pliego no es una tarea solo del área legal: es una decisión de negocio.",
+        ],
+      },
+      {
+        heading: "El pliego es el contrato que vas a firmar",
+        paragraphs: [
+          "Un proceso licitatorio rara vez está en un solo documento. Suele haber un pliego de condiciones generales, uno de condiciones particulares, especificaciones técnicas, un modelo de contrato y anexos. Durante el proceso se suman las circulares, que aclaran o modifican lo anterior.",
+          "Todo eso, junto con la oferta, termina formando el contrato. Por eso el primer paso es entender cómo se relacionan esos documentos y cuál prevalece cuando dicen cosas distintas. Ese orden de prelación suele estar escrito, y conviene tenerlo claro antes de leer el resto.",
+          "También conviene leer el pliego completo con un equipo integrado. Cuando lo legal, lo técnico y lo financiero se analizan por separado, cada área ve su parte y nadie ve cómo se combinan los riesgos.",
+        ],
+      },
+      {
+        heading: "Siete puntos para revisar antes de ofertar",
+        paragraphs: [],
+      },
+      {
+        heading: "1. Qué riesgos te están transfiriendo",
+        paragraphs: [
+          "Demanda, construcción, condiciones del suelo, cambios normativos, tipo de cambio. El pliego decide quién absorbe cada uno, aunque no siempre lo diga de forma explícita. Un riesgo que no está en el precio de la oferta es un riesgo que paga la empresa.",
+          "La gestión de una matriz de riesgos conjuntamente con planes de mitigación es vital para un análisis más acertado.",
+        ],
+      },
+      {
+        heading: "2. Las inversiones obligatorias y sus plazos",
+        paragraphs: [
+          "Qué hay que construir o equipar, en qué etapas y con qué hitos. La pregunta clave es qué pasa si un plazo se demora por causas ajenas al concesionario: un permiso ambiental, la entrega tardía de un área o una obra que dependía de otro.",
+        ],
+      },
+      {
+        heading: "3. Las tarifas y cómo se actualizan",
+        paragraphs: [
+          "Qué servicios tienen tarifa regulada y cuáles son libres. Cuál es la fórmula de ajuste, cada cuánto se aplica y quién la aprueba. En contratos largos, una cláusula de actualización débil puede desequilibrar el negocio entero.",
+          "Es un punto de definición que puede ser determinante, sobre todo en países con índices de inflación que crecen mes a mes.",
+        ],
+      },
+      {
+        heading: "4. Garantías, multas y causales de caducidad",
+        paragraphs: [
+          "Cuánto hay que garantizar y en qué momentos. Cómo se gradúan las penalidades. Qué incumplimientos pueden terminar el contrato y si existe un plazo para subsanarlos antes de llegar a eso.",
+        ],
+      },
+      {
+        heading: "5. El mecanismo de reequilibrio",
+        paragraphs: [
+          "Qué eventos habilitan un pedido de revisión económica, cómo se tramita y en qué plazos. Muchos pliegos exigen reclamar dentro de un período determinado: si se pasa, el derecho puede perderse.",
+        ],
+      },
+      {
+        heading: "6. El fin del contrato",
+        paragraphs: [
+          "Qué bienes revierten al Estado, cómo se reconocen las inversiones no amortizadas, si hay posibilidad de prórroga y cómo se organiza la transición. Lo que pasa en el último año también se decide el primer día.",
+        ],
+      },
+      {
+        heading: "7. Cómo se resuelven los conflictos",
+        paragraphs: [
+          "Qué jurisdicción interviene, si hay instancias previas de negociación o mediación y si se admite el arbitraje. En contratos de esta duración, algún desacuerdo es casi seguro: conviene saber de antemano dónde se va a discutir.",
+        ],
+      },
+      {
+        heading: "La etapa de consultas: una oportunidad que se desaprovecha",
+        paragraphs: [
+          "Casi todos los procesos prevén un período para hacer consultas por escrito. Las respuestas se publican como circulares y pasan a formar parte del pliego para todos los oferentes.",
+          "Es el momento de despejar ambigüedades. Una cláusula confusa hoy es un conflicto mañana, y una pregunta bien formulada puede cambiar la forma en que se interpreta durante todo el contrato. La clave es preguntar con precisión, sin revelar la estrategia de la propia oferta.",
+          "También hay que leer las circulares que surgen de las consultas de otros. A veces modifican plazos, requisitos o criterios de evaluación, y pasarlas por alto puede dejar una oferta fuera de juego.",
+        ],
+      },
+      {
+        heading: "Los errores más frecuentes",
+        paragraphs: [
+          "Leer solo los requisitos de admisión. Se arma la carpeta para calificar y se deja para después el análisis del contrato.",
+          "Analizar por áreas que no se hablan. Legal, técnica y finanzas revisan su parte, pero nadie integra el panorama. Este tipo de contratos exige un trabajo interdisciplinario complejo para evitar este error.",
+          "Suponer que se renegocia después. Contar con que un problema se va a resolver más adelante es apostar el negocio a algo que el pliego no garantiza.",
+          "No llevar las penalidades al plan de negocios. Multas, garantías y costos de cumplimiento también son costos, y deberían estar en el modelo financiero.",
+          "Ignorar las circulares. Las aclaraciones de último momento pueden cambiar las reglas que se usaron para preparar la oferta.",
+        ],
+      },
+      {
+        heading: "Cuatro preguntas antes de presentar una oferta",
+        paragraphs: [
+          "Una licitación se gana con una buena oferta. Un negocio de veinte o treinta años se sostiene con un buen contrato. Y ese contrato ya está escrito, casi por completo, en el pliego que la empresa tiene delante antes de ofertar.",
+          "Antes de presentar una oferta, vale la pena que el directorio pueda responder cuatro preguntas:",
+          "¿Qué riesgos asumimos y cuáles están reflejados en el precio?",
+          "¿Qué pasa si una inversión se demora por algo que no depende de nosotros?",
+          "¿Cómo se actualizan nuestros ingresos durante todo el contrato?",
+          "¿Qué podemos reclamar, en qué plazos y ante quién?",
+          "Si alguna de esas respuestas no está clara, todavía hay tiempo: la etapa de consultas existe para eso.",
+          "En NODUS acompañamos a operadores e inversores en el análisis de pliegos y en la preparación de ofertas para concesiones portuarias.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const blogTopics = [
@@ -507,4 +625,17 @@ export function getBlogPost(slug: string) {
 
 export function getBlogSlugs() {
   return blogPosts.map((post) => post.slug);
+}
+
+/** Notas relacionadas: primero las que comparten etiquetas o categoría, después las más recientes. */
+export function getRelatedPosts(post: BlogPost, limit = 3) {
+  return getSortedPosts()
+    .filter((candidate) => candidate.slug !== post.slug)
+    .map((candidate, index) => ({
+      candidate,
+      score: candidate.tags.filter((tag) => post.tags.includes(tag)).length * 2 + (candidate.category === post.category ? 3 : 0) - index * 0.01,
+    }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map(({ candidate }) => candidate);
 }

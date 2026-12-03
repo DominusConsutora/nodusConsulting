@@ -15,9 +15,11 @@ export const site = {
   defaultOgImage: "/og/nodus.jpg",
   areaServed: ["Argentina", "Latinoamérica"],
   address: { locality: "Ciudad Autónoma de Buenos Aires", country: "AR" },
-  // Perfiles oficiales (LinkedIn, etc.). Completar cuando estén confirmados:
-  // se publican como "sameAs" en los datos estructurados de la organización.
-  sameAs: [] as string[],
+  // Página de empresa en LinkedIn (ej.: "https://www.linkedin.com/company/nodus-consulting/").
+  // Mientras esté vacía, el sitio no muestra el ícono ni la publica en los datos estructurados.
+  linkedin: "",
+  // Otros perfiles oficiales de la empresa (YouTube, X, etc.), si los hubiera.
+  otherProfiles: [] as string[],
 };
 
 export type Founder = {
@@ -27,7 +29,8 @@ export type Founder = {
   description: string;
   image: string;
   knowsAbout: string[];
-  sameAs: string[];
+  /** URL del perfil personal de LinkedIn (ej.: "https://www.linkedin.com/in/usuario/"). */
+  linkedin: string;
 };
 
 export const founders: Founder[] = [
@@ -38,8 +41,7 @@ export const founders: Founder[] = [
     description: "Especialista en planificación estratégica, gestión y desarrollo portuario. Consultor de UNCTAD en Argentina.",
     image: "/brand/diego-salom-recorte.png",
     knowsAbout: ["Planificación portuaria", "Master plans portuarios", "Concesiones portuarias", "Capacitación portuaria", "Logística y vías navegables"],
-    // Completar con la URL de LinkedIn del perfil.
-    sameAs: [],
+    linkedin: "",
   },
   {
     slug: "cristian-rigueiro",
@@ -48,10 +50,11 @@ export const founders: Founder[] = [
     description: "Abogado especializado en gestión jurídica e institucional del sistema portuario y de vías navegables.",
     image: "/brand/cristian-rigueiro-recorte.png",
     knowsAbout: ["Derecho administrativo", "Contratación pública", "Regulación portuaria", "Puertos y vías navegables"],
-    // Completar con la URL de LinkedIn del perfil.
-    sameAs: [],
+    linkedin: "",
   },
 ];
+
+export const organizationProfiles = () => [site.linkedin, ...site.otherProfiles].filter(Boolean);
 
 export function getFounderByName(name: string) {
   return founders.find((founder) => name.startsWith(founder.name));

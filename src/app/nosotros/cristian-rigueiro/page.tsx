@@ -3,6 +3,7 @@ import { founders } from "@/data/site";
 import { JsonLd, breadcrumbJsonLd, pageMetadata, personJsonLd } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
+import { CompanyLinkedIn, LinkedInLink } from "@/components/Social";
 import profileStyles from "../diego-salom/page.module.css";
 import styles from "./page.module.css";
 
@@ -81,6 +82,7 @@ export default function CristianRigueiroPage() {
             <p className={profileStyles.kicker}>NODUS CONSULTING <span>/</span> COFUNDADOR</p>
             <h1>Cristian <em>Rigueiro.</em></h1>
             <p className={profileStyles.role}>Cofundador de NODUS / Abogado y especialista en gestión jurídica portuaria</p>
+            <p className={profileStyles.profileLinkedin}><LinkedInLink href={founder.linkedin} label="Ver perfil en LinkedIn" /></p>
           </div>
           <Image
             className={styles.avatar}
@@ -140,7 +142,7 @@ export default function CristianRigueiroPage() {
       <footer className={profileStyles.footer}>
         <Image src="/brand/logo-nodus.png" alt="NODUS Consulting" width={135} height={48} />
         <span>Consultoría portuaria estratégica</span>
-        <span>© 2025 NODUS</span>
+        <CompanyLinkedIn /><span>© {new Date().getFullYear()} NODUS</span>
       </footer>
     </main>
   );

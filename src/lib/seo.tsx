@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site, type Founder } from "@/data/site";
+import { founders, organizationProfiles, site, type Founder } from "@/data/site";
 
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 };
 
@@ -83,7 +83,8 @@ export function organizationJsonLd() {
         areaServed: site.areaServed.map((name) => ({ "@type": "Place", name })),
         knowsAbout: ["Consultoría portuaria", "Planificación portuaria", "Master plans portuarios", "Concesiones portuarias", "Asociaciones público-privadas", "Gobernanza portuaria", "Operación de terminales", "Port Community System", "Puertos sostenibles"],
         contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: site.email, availableLanguage: ["es", "en"] },
-        ...(site.sameAs.length ? { sameAs: site.sameAs } : {}),
+        ...(organizationProfiles().length ? { sameAs: organizationProfiles() } : {}),
+        founder: founders.map((item) => ({ "@type": "Person", "@id": personId(item), name: item.name, url: absoluteUrl(`/nosotros/${item.slug}`) })),
       },
       {
         "@type": "WebSite",
@@ -122,7 +123,7 @@ export function personJsonLd(founder: Founder) {
       url: absoluteUrl(`/nosotros/${founder.slug}`),
       worksFor: { "@id": organizationId },
       knowsAbout: founder.knowsAbout,
-      ...(founder.sameAs.length ? { sameAs: founder.sameAs } : {}),
+      ...(founder.linkedin ? { sameAs: [founder.linkedin] } : {}),
     },
   };
 }
