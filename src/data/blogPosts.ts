@@ -586,6 +586,68 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "por-que-fracasan-ofertas-tecnicamente-solidas",
+    category: "Regulación",
+    title: "Por qué fracasan ofertas que consideramos técnicamente sólidas",
+    excerpt:
+      "Una empresa puede tener el equipo, la experiencia y la oferta acordes para ganar una licitación y, aun así, quedar descartada en la primera etapa. Esto sucede muy seguido, y el motivo rara vez es la capacidad técnica. Estos son los motivos más comunes por los que una buena oferta no llega a competir.",
+    author: "Diego Salom · Cofundador de NODUS",
+    date: "2026-12-17",
+    heroImage: "/images/blog/por-que-fracasan-ofertas-tecnicamente-solidas.webp",
+    tags: ["Licitaciones", "Ofertas", "Regulación"],
+    services: ["concesiones-ppp-y-licitaciones", "regulacion-y-politicas-publicas"],
+    body: [],
+    sections: [
+      {
+        heading: "La documentación que nadie volvió a mirar",
+        paragraphs: [
+          "La mayoría de los pliegos separa la admisibilidad formal de la evaluación técnica y económica. Primero se verifica que la oferta cumpla los requisitos necesarios para continuar con su análisis. Si no supera esa primera etapa, la propuesta técnica ya no se evalúa y la oferta queda descalificada.",
+          "Algunos regímenes permiten subsanar errores formales dentro de un plazo; otros no lo permiten, o lo limitan a ciertos documentos. Contar con esa posibilidad es una apuesta. Lo prudente es armar la carpeta legal como si no hubiera segunda oportunidad y controlar cada vencimiento contra la fecha de apertura de sobres.",
+        ],
+      },
+      {
+        heading: "Responder lo que el pliego pregunta",
+        paragraphs: [
+          "La propuesta técnica suele escribirse desde la experiencia de la empresa: lo que hizo, cómo trabaja, qué la distingue de otras. El evaluador lee con una grilla. Cada criterio tiene un puntaje asignado, y lo que busca en la oferta es la respuesta a ese criterio puntual, sin vueltas, interpretaciones ni suposiciones.",
+          "Cada pliego tiene su propio índice, y el oferente debe respetar ese orden para agilizar y facilitar la evaluación.",
+          "Hay una práctica simple que evita buena parte de estas pérdidas: antes de escribir, armar una matriz con cada requisito y cada criterio de evaluación del pliego, e indicar en qué página de la oferta se responde. Si un casillero queda vacío, falta algo. Si la respuesta está repartida en tres lugares distintos, conviene ordenarla. Un método claro facilita la lectura de la propuesta.",
+          "Lo mismo vale para los antecedentes. Un contrato similar suma cuando se acredita en los términos que pide el pliego (monto, plazo, tipo de servicio, certificación del comitente). Mencionarlo en la presentación institucional de la empresa nunca alcanza.",
+        ],
+      },
+      {
+        heading: "Garantías, firmas y plazos",
+        paragraphs: [
+          "Hay errores que no admiten corrección y son determinantes. La garantía de mantenimiento de oferta es el caso típico: un monto mal calculado, el beneficiario equivocado, una vigencia más corta que la exigida o una póliza de una aseguradora que no cumple los requisitos establecidos en el pliego. En muchos procesos, cualquiera de esas fallas descalifica automáticamente.",
+          "Con las firmas pasa algo parecido. Aunque parezca un detalle menor y en la mayoría de los casos sea subsanable, cada hoja del pliego debe estar firmada por el apoderado declarado oportunamente, quien debe acompañar el poder debidamente certificado.",
+        ],
+      },
+      {
+        heading: "Las consultas que nadie hizo",
+        paragraphs: [
+          "Todo pliego tiene su interpretación: una especificación ambigua, dos cláusulas que se contradicen, un requisito que no está claro cómo acreditar. Para eso existe el período de consultas, y muchas empresas no hacen las que deberían, a veces por falta de tiempo y otras por exceso de confianza.",
+          "El costo de no preguntar aparece después. Cada oferente resuelve la duda a su manera y la comisión termina con ofertas difíciles de comparar. Si la interpretación propia no coincide con la del organismo, la oferta pierde puntos o queda observada. Presentar todo con claridad, en tiempo y forma, es un punto a favor ante quien la analiza.",
+          "Preguntar bien también tiene su técnica. La consulta tiene que ser precisa, citar el artículo en cuestión y, si se puede, proponer una interpretación concreta para que la respuesta sea certera. Y hay que leer todas las circulares, también las que responden preguntas de otros: aclaran o modifican el pliego para todos los oferentes por igual.",
+        ],
+      },
+      {
+        heading: "Un precio que se pueda explicar",
+        paragraphs: [
+          "La oferta económica también se cae por razones que no tienen que ver con un precio elevado. Una cotización muy por debajo del presupuesto oficial, o del resto de las ofertas, puede considerarse riesgosa, y en ese caso la comisión pide que se justifique. Si la empresa, en su apertura de costos, no logra demostrar cómo armó el monto, su propuesta puede considerarse poco seria o fuera de los valores de mercado. Ofertar muy por debajo del presupuesto oficial no asegura el éxito en la licitación.",
+          "Pesan también las inconsistencias internas: errores de cálculo en la planilla de cotización, cantidades que no coinciden con el cómputo del pliego, una estructura de costos que no cierra con el plan de trabajo o con la dotación de personal descripta en la propuesta técnica. Cuando la parte técnica y la económica cuentan historias distintas, el evaluador lo nota y la ponderación cae.",
+          "Es habitual que las partes técnica y económica las realicen las áreas correspondientes, sin una revisión cruzada final antes del cierre.",
+        ],
+      },
+      {
+        heading: "Leer la oferta como la va a leer la comisión",
+        paragraphs: [
+          "Casi todos estos problemas tienen algo en común: muchas veces, el equipo involucrado en la presentación de la oferta no detecta errores o faltantes que un equipo especializado en este tipo de análisis vería a simple vista. Por eso es necesaria una revisión independiente antes de la presentación, con el pliego como única referencia.",
+          "En NODUS acompañamos a empresas de la comunidad portuaria y logística, y a proveedores de servicios de distintos rubros, que se presentan a licitaciones y concursos. Leemos el pliego con ellas, revisamos la documentación, analizamos la propuesta y sus riesgos, y hacemos recomendaciones antes de que la oferta sea presentada. El trabajo es confidencial: la empresa presenta su oferta y nosotros la ayudamos a que llegue completa.",
+          "Si están preparando una oferta, conversemos.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const blogTopics = [
